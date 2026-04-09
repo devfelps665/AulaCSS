@@ -1,0 +1,15 @@
+.box {
+  width: 100px; /* Aqui deifinimos a largura da caixa */
+  height: 100px; /* Aqui  definimos a altura da caixa */
+  border: 10px solid black; /* Aqui definimos a borda da caixa */
+}
+
+.box2 {
+  width: 100%;
+  background-color: skyblue;
+
+  padding: 10px;
+  border: 5px solid red;
+
+  box-sizing: border-box;
+}

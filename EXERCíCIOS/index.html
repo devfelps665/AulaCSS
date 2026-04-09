@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Exercicio Box Model</title>
+  </head>
+  <body>
+    <h1>Diferença entre content Box e Border Box</h1>
+    <div class="container">
+      <div class="box-content-box">
+        <h2>Aqui é Content-Box</h2>
+        <p>
+          O width define apenas o conteúdo. <br />
+          Padding e border aumentam o tamanho
+        </p>
+      </div>
+
+      <div class="box-border-box">
+        <h2>Aqui é Border-Box</h2>
+        <p>
+          O width inclui conteúdo, Padding e border. <br />
+          O tamanho final é fixo
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
